@@ -1,40 +1,34 @@
 {
     "articles": [
         {
-            "title": "I test the top TVs. These are the 7 best Black Friday The Frame TV deals still live - CNN",
-            "description": "Our tech reviewer is a TV obsessive, and he\u2019s picked out the top art TV deals of Black Friday, including Samsung\u2019s The Frame and The Frame Pro.",
-            "url": "https://www.cnn.com/cnn-underscored/deals/samsung-the-frame-tv-black-friday-deals-2026-11-27",
-            "image": "https://media.cnn.com/api/v1/images/stellar/prod/samsung-the-frame-tv-pro-cnnu-2.jpg?c=16x9&q=w_800,c_fill"
+            "title": "Cyber Monday savings just landed on new AirTags, AirPods, Macs and iPads - CNN",
+            "description": "Apple products, including AirPods, AirTags, iPads, MacBooks and official accessories, are still on sale for Cyber Monday.",
+            "url": "https://www.cnn.com/cnn-underscored/deals/apple-cyber-monday-deals-2026-11-29",
+            "image": "https://media.cnn.com/api/v1/images/stellar/prod/molly-apple-airtag-keychain.jpg?c=16x9&q=w_800,c_fill"
         },
         {
-            "title": "The Big List Of Upcoming Video Game Remakes - Game Informer",
-            "description": "Everything gets remade, eventually. - Game Informer",
-            "url": "https://gameinformer.com/2026/11/27/the-big-list-of-upcoming-video-game-remakes",
-            "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/07/30/eb9ecc01/RE-Veronica-art-lancscape.jpg.webp"
+            "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
+            "description": "\"Grand Theft Auto VI\" earned nearly $4 billion in 24 hours ahead of the holidays, as industry experts say video games now out-earn movies with 212 million Americans playing weekly.",
+            "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
+            "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2020/06/0/0/child-video-game-iStock.jpg?ve=1&tl=1"
         },
         {
-            "title": "Why Some Websites Will Stop Working On Your iPhone In 48 Hours - Forbes",
-            "description": "No description available.",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNWhuZTk5d2IxVENnb1EwaW53TnZibmVyMkZlaExJZDlzclJfcXpna2tpcHlIeFJMVnBJa1JqLTZGZlU2OEZvTnJDZDVhRjAwczFIdFY0c3ItMVNTQXA5UzBFVGprSTIwbW43bjlDcF8xSG1JYi1jVFhFV2RjZzk2d2NLZUlGTEpWd1BmMDdKNGdQS0kxd3M4a0QzRUNVWGlNSkp6cWNlMUZlUHBHanItalZxVVQ?oc=5",
-            "image": null
+            "title": "Guilt-ridden adult GTA 6 gamers losing sleep as they try to shield kids from violent storylines - Yahoo",
+            "description": "\"No more GTA for me while they're either home or awake,\" one Queens dad of two told The Post.",
+            "url": "https://nypost.com/2026/11/29/entertainment/guilt-ridden-adult-gta-6-gamers-losing-sleep-as-they-try-to-shield-kids-from-violent-storylines/",
+            "image": "https://s.yimg.com/lo/mysterio/api/0868f9d764e1a1b06f38c3241cab4dc6314112595defa87660d4a2af858a5ade/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2Ff50dffdb2df922a11d346890091348e8.jpg"
         },
         {
-            "title": "Telegram warns iPhone owners of mass hacks. Pavel Durov says opening a website could be enough for an attack - dev.ua",
-            "description": "No description available.",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOSDF4S1FlMERkRXZweVY5c3RybWJtYTRITm5BeTNlVWRDVWp6elVTTGIyMUpfU3VQYUNPUW4tZXZfTFd1VkpVRGNGbDduRDFr?oc=5",
-            "image": null
+            "title": "Pok\u00e9mon Returns to Starbucks on December 1 With Brand-New Exclusive Collection - Comic Book Resources",
+            "description": "Pok\u00e9mon partners with Starbucks for a dazzling new merchandise collection starring Pikachu, Charmander, Slowpoke and other fan-favorites from Gen I.",
+            "url": "https://www.cbr.com/pokemon-starbucks-china-exclusive-collection/",
+            "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/pok-mon-returns-to-starbucks-on-december-1-with-brand-new-exclusive-collection.jpg?w=1600&h=900&fit=crop"
         },
         {
-            "title": "HomePod Mini 2 in (RED) Seemingly Spotted Ahead of Announcement - MacRumors",
-            "description": "No description available.",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBicE5HTmZQTnJ6MXNIdEhjRFQtTFpvLUswNWF3ZTVLYjR1Ql9VbVJJR2R6SFdjRGlnM1ZlV1YxM2d5SFFqRlI4UDdfakFOQWpVTFE4TVpRbC0zU2hhb001WVdDeVBlU0Nhc1lLb3p4Skw4cFB1c29UUEw2Mks3YW8?oc=5",
-            "image": null
-        },
-        {
-            "title": "Apparently the iPhone Air 2 isn\u2019t going to be as big of an upgrade as we thought - PhoneArena",
-            "description": "No description available.",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnlCbHd3dlYwWVhRY0ZwREVabUIzN2haeV9BTlBFVVRrSmJaTWhmSXI3RXFqZ2ZRQmlfOUNPWDkxMFZRTS0yRm1BWVFZMGVVdWZkQXo0ZDFtLWJzSzFwS3NnOWU3RDFJQVhOa1JwdDlDUndFVHVIY25TNnZBV1JZYzcwZVJjUUFOUjJrMUxubHNRUkhaTzlaaw?oc=5",
-            "image": null
+            "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates - TechCrunch",
+            "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+            "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+            "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675"
         }
     ]
 }
