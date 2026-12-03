@@ -1,40 +1,34 @@
 {
     "articles": [
         {
-            "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
-            "description": "We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models.",
-            "url": "https://www.pcmag.com/news/laptop-deals-acer-asus-dell-hp-samsung-cyber-monday-2026",
-            "image": "https://i.pcmag.com/imagery/articles/07vmHwVouoxchDiwyPZ7tb1-1.fit_lim.size_1200x630.v1796076185.png"
+            "title": "Regulation Set M-D Is Now Live in Pok\u00e9mon Champions - Pokemon.com",
+            "description": "Get ready for new strategies and fresh battles with over 20 new eligible Pok\u00e9mon!",
+            "url": "https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions",
+            "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-champions/2026/11/24/pokemon-champions-169-en.png"
         },
         {
-            "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed] - 9to5Mac",
-            "description": "Google Authenticator version 5.2.2 crashes on launch for many iPhone and iPad users. Here\u2019s what to do in the meantime.",
-            "url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/google-authenticator.jpg?quality=82&strip=all&resize=1200,628"
+            "title": "You can now use Claude by talking to your Apple Watch - TechCrunch",
+            "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+            "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+            "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
         },
         {
-            "title": "These are the Switch 2 deals we\u2019d pick up before Cyber Monday closes out - The Verge",
-            "description": "Here, we\u2019ve rounded up the best Cyber Monday Nintendo Switch 2 deals still available, including discounts on console bundles, games, controllers, and other gear.",
-            "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
-            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0175_f1b8d7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+            "title": "Meta Working on New 'IRL' Social App - MacRumors",
+            "description": "Meta is working on a new app called IRL, which is aimed at discovering local events. The app is listed in the App Store now, but it isn't...",
+            "url": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
+            "image": "https://images.macrumors.com/t/Tbp-Sp_D59SaaL0YUxMY94bqzwE=/1772x/article-new/2026/12/meta-irl-app.jpg"
         },
         {
-            "title": "If you buy one thing on Cyber Monday, make it this smart speaker that\u2019s 58% off - CNN",
-            "description": "You can now get the best smart speaker of all for less than the retail prices of its cheaper rivals, thanks to this Cyber Monday deal on Amazon.",
-            "url": "https://www.cnn.com/cnn-underscored/deals/amazon-echo-dot-max-cyber-monday-deal-2026-11-30",
-            "image": "https://media.cnn.com/api/v1/images/stellar/prod/amazon-echodotmax-cnnu-6.jpg?c=16x9&q=w_800,c_fill"
+            "title": "CarPlay gets a boost from five recent app launches - 9to5Mac",
+            "description": "CarPlay picked up new ways to follow baseball and track storms over the summer. This fall, five more popular iPhone...",
+            "url": "https://9to5mac.com/2026/12/01/carplay-gets-a-boost-from-five-recent-app-launches/",
+            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/Apple-WWDC25-iOS-26-CarPlay-widgets-250609_big.jpg.large_2x.jpg?quality=82&strip=all&resize=1200,628"
         },
         {
-            "title": "The best products we\u2019ve tested this year are still on sale for Cyber Monday - CNN",
-            "description": "Cyber Monday is the best time to save big on all of our favorite tested products, including KitchenAid stand mixers, Ninja blenders and more.",
-            "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-tested-deals-2026-11-30",
-            "image": "https://media.cnn.com/api/v1/images/stellar/prod/best-stand-mixers-kitchenaid-5qtartisanal-1-cnnu.jpg?c=16x9&q=w_800,c_fill"
-        },
-        {
-            "title": "Xbox sale round-up December 1, 2026 - TrueAchievements",
-            "description": "New Xbox sales are now live, with big discounts on BioShock, BioShock Infinite, BioShock 2, Dead Cells, Warhammer 40,000: Space Marine II, Aliens: Fireteam Elite, Coffee Talk and more",
-            "url": "https://www.trueachievements.com/n64421/xbox-sale-roundup-december-1-2026",
-            "image": "https://www.trueachievements.com/imgs/179367/xbox-sale-round-up.jpg"
+            "title": "Report: iPhone Duo outsold Samsung\u2019s flagship foldables by 37% in its third week - 9to5Mac",
+            "description": "While the iPhone Duo lagged behind two Samsung foldables during their respective first two weeks, it took the lead in weekly sales in its third week.",
+            "url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/",
+            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-15.jpg?quality=82&strip=all&resize=1200,628"
         }
     ]
 }
