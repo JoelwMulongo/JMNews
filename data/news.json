@@ -1,34 +1,40 @@
 {
     "articles": [
         {
-            "title": "Regulation Set M-D Is Now Live in Pok\u00e9mon Champions - Pokemon.com",
-            "description": "Get ready for new strategies and fresh battles with over 20 new eligible Pok\u00e9mon!",
-            "url": "https://www.pokemon.com/uk/news/regulation-set-m-d-is-now-live-in-pokemon-champions",
-            "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-champions/2026/11/24/pokemon-champions-169-en.png"
+            "title": "Thief: The Dark Project Remastered Reviews - OpenCritic",
+            "description": "Thief: The Dark Project Remastered is rated 'Strong' after being reviewed by 17 critics, with an overall average score of 80. It's ranked in the top 17% of games and recommended by 65% of...",
+            "url": "https://opencritic.com/game/21831/thief-the-dark-project-remastered",
+            "image": "https://img.opencritic.com/game/21831/o/3keo3qOU.jpg"
         },
         {
-            "title": "You can now use Claude by talking to your Apple Watch - TechCrunch",
-            "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-            "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-            "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+            "title": "Xbox just bought another studio to help rebuild Halo, and Activision is setting a massive goal - Windows Central",
+            "description": "Halo has a new developer, and Xbox has a new studio. Methodical Games has joined Activision to lead the charge on reviving Xbox's former flagship franchise.",
+            "url": "https://www.windowscentral.com/gaming/halo/xbox-and-activision-acquire-methodical-games-to-lead-halo-respawn-and-infinity-ward-alumni-in-tow",
+            "image": "https://cdn.mos.cms.futurecdn.net/wY2vXmW57gQoRSxx5x4ufb-2114-80.jpg"
         },
         {
-            "title": "Meta Working on New 'IRL' Social App - MacRumors",
-            "description": "Meta is working on a new app called IRL, which is aimed at discovering local events. The app is listed in the App Store now, but it isn't...",
-            "url": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
-            "image": "https://images.macrumors.com/t/Tbp-Sp_D59SaaL0YUxMY94bqzwE=/1772x/article-new/2026/12/meta-irl-app.jpg"
+            "title": "Video: Digital Foundry Delivers Its Tech Review For Rayman Legends Retold - Nintendo Life",
+            "description": "Blurred lines",
+            "url": "https://www.nintendolife.com/news/2026/12/video-digital-foundry-delivers-its-tech-review-for-rayman-legends-retold",
+            "image": "https://images.nintendolife.com/37c1f4e02b064/1280x720.jpg"
         },
         {
-            "title": "CarPlay gets a boost from five recent app launches - 9to5Mac",
-            "description": "CarPlay picked up new ways to follow baseball and track storms over the summer. This fall, five more popular iPhone...",
-            "url": "https://9to5mac.com/2026/12/01/carplay-gets-a-boost-from-five-recent-app-launches/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/Apple-WWDC25-iOS-26-CarPlay-widgets-250609_big.jpg.large_2x.jpg?quality=82&strip=all&resize=1200,628"
+            "title": "Fujifilm Climbs Chris\u2019 AF Tracking Rankings \u2013 Sony Still Ahead, but the Gap Is Shrinking - Fuji Rumors",
+            "description": "Chris from PetaPixel has ranked the autofocus performance of all camera brands. Sony Nikon Canon Fujifilm (prev. 6) OM System Sigma Panasonic Leica Fujifilm was able to climb a few positions thanks to the new autofocus of the Fujifilm X-T6. Chris says: This n\u2026",
+            "url": "https://www.fujirumors.com/fujifilm-climbs-chris-af-tracking-rankings-sony-still-ahead-but-the-gap-is-shrinking/",
+            "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/AF-tracking-ranking.jpg"
         },
         {
-            "title": "Report: iPhone Duo outsold Samsung\u2019s flagship foldables by 37% in its third week - 9to5Mac",
-            "description": "While the iPhone Duo lagged behind two Samsung foldables during their respective first two weeks, it took the lead in weekly sales in its third week.",
-            "url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-15.jpg?quality=82&strip=all&resize=1200,628"
+            "title": "\u2018Iron Man\u2019 Video Game Trailer: Marvel, Electronic Arts Reveal Tony Stark\u2019s New Story Ahead of 2027 Release - Variety",
+            "description": "Electronic Arts and Marvel have unveiled the first trailer for the \"Iron Man\" video game and a planned 2027 release.",
+            "url": "https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
+            "image": "https://variety.com/wp-content/uploads/2026/12/Iron-Man-video-game-2.jpg?w=1000&h=563&crop=1"
+        },
+        {
+            "title": "Apple\u2019s iPhone App of the Year is a playful camera app that shuns AI - TechCrunch",
+            "description": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
+            "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+            "image": "https://techcrunch.com/wp-content/uploads/2026/12/6841066a2bdf10300d9ff436_holdme-big.jpg?resize=1200,1063"
         }
     ]
 }
