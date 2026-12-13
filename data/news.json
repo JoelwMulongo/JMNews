@@ -1,40 +1,34 @@
 {
     "articles": [
         {
-            "title": "Lady Gaga Joins \u2018The Witcher 4\u2019 as Game Sets 2028 Release - Variety",
-            "description": "Lady Gaga will star in \"The Witcher 4.\" CD Projekt Red has revealed the game will get a 2028 release date.",
-            "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
-            "image": "https://variety.com/wp-content/uploads/2026/05/GettyImages-2271757517-e1780118341222.jpg?w=1000&h=563&crop=1"
+            "title": "Discord is ditching Electron for a new Rust-based client - Ars Technica",
+            "description": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+            "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+            "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png"
         },
         {
-            "title": "\u2018BioShock 4\u2019 First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028 - Variety",
-            "description": "2K has revealed the first \"BioShock 4\" teaser as well as the game's official title. A remake of the original \"BioShock\" will debut in 2028.",
-            "url": "https://variety.com/2026/gaming/news/bioshock-4-teaser-title-original-game-remake-2028-1236971419/",
-            "image": "https://variety.com/wp-content/uploads/2026/12/bioshock.jpg?w=1000&h=563&crop=1"
+            "title": "The Internet Reacts To The Game Awards 2026 - Kotaku",
+            "description": "It was a night full of ups and almost no downs",
+            "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
+            "image": "https://kotaku.com/app/uploads/2026/12/GettyImages-2309318219-e1797019081587.jpg"
         },
         {
-            "title": "Tales of the Abyss Reprise announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
-            "description": "Bandai Namco has announced Tales of the Abyss Reprise, a modern reimagining of Tales of the Abyss for PlayStation 5, Xbox Series, Switch 2, and PC (Steam). It will launch in 2027.",
-            "url": "https://www.gematsu.com/2026/12/tales-of-the-abyss-reprise-announced-for-ps5-xbox-series-switch-2-and-pc",
-            "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Tales-Abyss-Remake-Ann_12-10-26.jpg"
+            "title": "How To Get Started In Silksong's Sea Of Sorrow DLC - Kotaku",
+            "description": "You don't have to travel far to get to Pharloom Bay, but you might not like the trip",
+            "url": "https://kotaku.com/how-to-get-started-in-silksongs-sea-of-sorrow-dlc-2001007912",
+            "image": "https://kotaku.com/app/uploads/2026/12/avastyepirates.jpg"
         },
         {
-            "title": "The Game Awards 2026: All the biggest news and trailers - The Verge",
-            "description": "The Game Awards 2026 kick off on December 10th at 7:30PM ET and will likely include games such as The Witcher 4, Final Fantasy 7 Revelation, and more.",
-            "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/STKE009_Game_Awards_2025_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+            "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS - The Register",
+            "description": "'One of the most dangerous vulnerabilities I\u2019ve seen in my career,' ThreatLocker CEO tells The Reg",
+            "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+            "image": "https://image.theregister.com/5314340.jpg?imageId=5314340&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
         },
         {
-            "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library - The Register",
-            "description": "PyTorch is victorious",
-            "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
-            "image": "https://image.theregister.com/5315946.jpg?imageId=5315946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-        },
-        {
-            "title": "BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More - Game Informer",
-            "description": "The Legacy Editions of each game also include various quality of life improvements. - Game Informer",
-            "url": "https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new",
-            "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/321b483b/bioshock.jpg.webp"
+            "title": "House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer",
+            "description": "House House has spoken out publicly against Xbox in accordance with the Palestinian-led BDS boycott against Microsoft. - Game Informer",
+            "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription",
+            "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/08/03/5a21c5d0/20260717005234_1.jpg.webp"
         }
     ]
 }
