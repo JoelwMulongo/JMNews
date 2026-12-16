@@ -1,40 +1,40 @@
 {
     "articles": [
         {
-            "title": "Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life",
-            "description": "December game updates have arrived",
-            "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles",
-            "image": "https://images.nintendolife.com/403982406ba9d/1280x720.jpg"
+            "title": "Apple releases iOS 27.4 beta 1 for iPhone developers - 9to5Mac",
+            "description": "Apple has released iOS 27.4 beta 1 for iPhone. If last year is any indication, developers could be waiting until January for the second beta.",
+            "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
+            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&resize=1200,628"
         },
         {
-            "title": "Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process - IGN",
-            "description": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
-            "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-            "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80"
+            "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
+            "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+            "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+            "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
         },
         {
-            "title": "Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds - TechPowerUp",
-            "description": "It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using 70% less\u2026",
-            "url": "https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds",
-            "image": "https://www.techpowerup.com/img/rR4Ii3UgD2WJ29PQ.jpg"
+            "title": "How TV Manufacturers Are Detecting TV Reviewers - Hackaday",
+            "description": "It\u2019s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called \u2018golden samples\u2019 and actively cheating on the te\u2026",
+            "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+            "image": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg"
         },
         {
-            "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash - 404 Media",
-            "description": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features\u2019 rollout.",
-            "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
-            "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/07-2.jpg"
+            "title": "Apple Home gets upgraded in two ways with iOS 27.3 - 9to5Mac",
+            "description": "iOS 27.3 launched this week with many new features, including two changes that make Apple Home even better. Here's what's new.",
+            "url": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/",
+            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628"
         },
         {
-            "title": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw - Politico",
-            "description": "New research found that Chinese-speaking hackers exploited the NemesIIS vulnerability in Microsoft\u2019s .NET software framework to target agencies with critical national security functions.",
-            "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
-            "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F97%2F94%2F2711b1d149fdb993c26c3adfeb8d%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2308310918"
+            "title": "The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer - TODAY.com",
+            "description": "Fruit has health benefits due to fiber, prebiotics, flavonoids and omega-3 fatty acids. These fruits can lower the risk of heart disease, dementia and cancer.",
+            "url": "https://www.today.com/health/diet-fitness/best-fruits-reduce-heart-disease-risk-cancer-dementia-high-cholesterol-rcna614575",
+            "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-09/heart-healthy-fruits-mh-09292026-308c9b.jpg"
         },
         {
-            "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies - Polygon.com",
-            "description": "Using farm manure is the latest OP strategy for GTA 6 robberies and heists",
-            "url": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
-            "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg?w=1600&h=900&fit=crop"
+            "title": "Nintendo\u2019s Switch 2 Pro Controller is receiving a rare discount right now - The Verge",
+            "description": "While it resembles the original Switch Pro Controller, the updated model features extra buttons and a 3.5mm audio jack; it can also wake the Switch 2 from sleep.",
+            "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0363_95dd31.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
         }
     ]
 }
