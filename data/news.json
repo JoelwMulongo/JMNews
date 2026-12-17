@@ -1,40 +1,40 @@
 {
     "articles": [
         {
-            "title": "Apple releases iOS 27.4 beta 1 for iPhone developers - 9to5Mac",
-            "description": "Apple has released iOS 27.4 beta 1 for iPhone. If last year is any indication, developers could be waiting until January for the second beta.",
-            "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&resize=1200,628"
+            "title": "OpenAI's Skydive kicks off a new era of self-driving computers - Yahoo Finance",
+            "description": "Skydive's bright idea of vibe computing with your voice strikes an important inflection point.",
+            "url": "https://finance.yahoo.com/technology/article/openais-skydive-kicks-off-a-new-era-of-self-driving-computers-110000872.html",
+            "image": "https://s.yimg.com/lo/mysterio/api/1c3d8f55fd5a33fe321d332c953a2fcd79a2686272adcfc2f8a079e3b223a91d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7921cbc5-2ef1-4ae3-ac17-a96bf9fdbc1e"
         },
         {
-            "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
-            "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-            "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-            "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
+            "title": "Boomerang Fu pulled from Xbox store in support of BDS boycott against Microsoft - TrueAchievements",
+            "description": "After developer House House delisted Untitled Goose Game on Xbox and called for a boycott of the platform, Cranky Watermelon has now pulled Boomerang Fu from Xbox.",
+            "url": "https://www.trueachievements.com/news/boomerang-fu-pulled-from-xbox-store-in-support-of-bds-boycott-against-microsoft",
+            "image": "https://www.trueachievements.com/imgs/181876/boomerang-fu-pulled-from-xbox-store-as-developer-joins-microsoft-boycott.jpg"
         },
         {
-            "title": "How TV Manufacturers Are Detecting TV Reviewers - Hackaday",
-            "description": "It\u2019s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called \u2018golden samples\u2019 and actively cheating on the te\u2026",
-            "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
-            "image": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg"
+            "title": "Claude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers? - Business Insider",
+            "description": "Anthropic's Claude found a potential dwarf planet in five hours. AI is raising a profound question about the future of scientific understanding.",
+            "url": "https://www.businessinsider.com/anthropic-claude-dwarf-planet-ai-scientific-discovery-2026-12#article",
+            "image": "https://i.insider.com/6b205ab04fa8f1b815ac271e?width=1200&format=jpeg"
         },
         {
-            "title": "Apple Home gets upgraded in two ways with iOS 27.3 - 9to5Mac",
-            "description": "iOS 27.3 launched this week with many new features, including two changes that make Apple Home even better. Here's what's new.",
-            "url": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628"
+            "title": "AirPods Max 3: Everything to Expect - MacRumors",
+            "description": "Apple's next-generation AirPods Max could launch as soon as next year, following this year's update focused on the H2 chip and new audio...",
+            "url": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/",
+            "image": "https://images.macrumors.com/t/sYqzWX0eBI9XaeHIY326pi8NlQM=/2500x/article-new/2026/12/AirPods-Max-3-Feature.jpg"
         },
         {
-            "title": "The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer - TODAY.com",
-            "description": "Fruit has health benefits due to fiber, prebiotics, flavonoids and omega-3 fatty acids. These fruits can lower the risk of heart disease, dementia and cancer.",
-            "url": "https://www.today.com/health/diet-fitness/best-fruits-reduce-heart-disease-risk-cancer-dementia-high-cholesterol-rcna614575",
-            "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-09/heart-healthy-fruits-mh-09292026-308c9b.jpg"
+            "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks - BleepingComputer",
+            "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
+            "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+            "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg"
         },
         {
-            "title": "Nintendo\u2019s Switch 2 Pro Controller is receiving a rare discount right now - The Verge",
-            "description": "While it resembles the original Switch Pro Controller, the updated model features extra buttons and a 3.5mm audio jack; it can also wake the Switch 2 from sleep.",
-            "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
-            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0363_95dd31.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+            "title": "The latest Galaxy S27 Pro leak reveals what fans feared most - Android Police",
+            "description": "A glimpse of the final Galaxy S27 Pro design",
+            "url": "https://www.androidpolice.com/samsung-galaxy-s27-pro-leaks-reveal-what-fans-feared-most/",
+            "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-charger.JPG?w=1600&h=900&fit=crop"
         }
     ]
 }
