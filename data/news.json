@@ -1,40 +1,34 @@
 {
     "articles": [
         {
-            "title": "OpenAI's Skydive kicks off a new era of self-driving computers - Yahoo Finance",
-            "description": "Skydive's bright idea of vibe computing with your voice strikes an important inflection point.",
-            "url": "https://finance.yahoo.com/technology/article/openais-skydive-kicks-off-a-new-era-of-self-driving-computers-110000872.html",
-            "image": "https://s.yimg.com/lo/mysterio/api/1c3d8f55fd5a33fe321d332c953a2fcd79a2686272adcfc2f8a079e3b223a91d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7921cbc5-2ef1-4ae3-ac17-a96bf9fdbc1e"
+            "title": "iOS 27.3 adds new Apple Photos feature that\u2019s an instant favorite - 9to5Mac",
+            "description": "iOS 27.3 launched this week with many new features, including a powerful Apple Photos upgrade that's become an instant favorite for me.",
+            "url": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/",
+            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&resize=1200,628"
         },
         {
-            "title": "Boomerang Fu pulled from Xbox store in support of BDS boycott against Microsoft - TrueAchievements",
-            "description": "After developer House House delisted Untitled Goose Game on Xbox and called for a boycott of the platform, Cranky Watermelon has now pulled Boomerang Fu from Xbox.",
-            "url": "https://www.trueachievements.com/news/boomerang-fu-pulled-from-xbox-store-in-support-of-bds-boycott-against-microsoft",
-            "image": "https://www.trueachievements.com/imgs/181876/boomerang-fu-pulled-from-xbox-store-as-developer-joins-microsoft-boycott.jpg"
+            "title": "\u2018Witcher IV\u2019 Makers Say They\u2019re in Awe of \u2018GTA VI\u2019 - Bloomberg",
+            "description": "Top directors discuss their plans for the open-world fantasy game, how they plan to innovate from The Witcher III and GTA inspirations",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi",
+            "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwEhGHXVRJco/v1/1200x800.jpg"
         },
         {
-            "title": "Claude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers? - Business Insider",
-            "description": "Anthropic's Claude found a potential dwarf planet in five hours. AI is raising a profound question about the future of scientific understanding.",
-            "url": "https://www.businessinsider.com/anthropic-claude-dwarf-planet-ai-scientific-discovery-2026-12#article",
-            "image": "https://i.insider.com/6b205ab04fa8f1b815ac271e?width=1200&format=jpeg"
+            "title": "Review | The best video games of 2026 - The Washington Post",
+            "description": "The strength of gaming this year went far beyond \u201cGrand Theft Auto VI.\u201d",
+            "url": "https://www.washingtonpost.com/entertainment/video-games/2026/12/17/best-video-games-2026/",
+            "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/OZR2ACBYA5DBFHOE7R7VHP42BE.jpg&w=1440"
         },
         {
-            "title": "AirPods Max 3: Everything to Expect - MacRumors",
-            "description": "Apple's next-generation AirPods Max could launch as soon as next year, following this year's update focused on the H2 chip and new audio...",
-            "url": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/",
-            "image": "https://images.macrumors.com/t/sYqzWX0eBI9XaeHIY326pi8NlQM=/2500x/article-new/2026/12/AirPods-Max-3-Feature.jpg"
+            "title": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app - Ars Technica",
+            "description": "Microsoft\u2019s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+            "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+            "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg"
         },
         {
-            "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks - BleepingComputer",
-            "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
-            "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-            "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg"
-        },
-        {
-            "title": "The latest Galaxy S27 Pro leak reveals what fans feared most - Android Police",
-            "description": "A glimpse of the final Galaxy S27 Pro design",
-            "url": "https://www.androidpolice.com/samsung-galaxy-s27-pro-leaks-reveal-what-fans-feared-most/",
-            "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-charger.JPG?w=1600&h=900&fit=crop"
+            "title": "Microsoft: Users may need to reinstall Windows to fix update failures - BleepingComputer",
+            "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
+            "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+            "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg"
         }
     ]
 }
