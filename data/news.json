@@ -1,34 +1,40 @@
 {
     "articles": [
         {
-            "title": "iOS 27.3 adds new Apple Photos feature that\u2019s an instant favorite - 9to5Mac",
-            "description": "iOS 27.3 launched this week with many new features, including a powerful Apple Photos upgrade that's become an instant favorite for me.",
-            "url": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&resize=1200,628"
+            "title": "BBC Travel's favourite stories of 2026 - BBC",
+            "description": "From witnessing a once-in-a-lifetime event in Spain to meeting the \"wildest woman in America\", these are the eight stories we couldn't stop talking about this year.",
+            "url": "https://www.bbc.com/travel/article/20261217-bbc-travels-favourite-stories-of-2026",
+            "image": "https://ychef.files.bbci.co.uk/624x351/p0ptth95.jpg"
         },
         {
-            "title": "\u2018Witcher IV\u2019 Makers Say They\u2019re in Awe of \u2018GTA VI\u2019 - Bloomberg",
-            "description": "Top directors discuss their plans for the open-world fantasy game, how they plan to innovate from The Witcher III and GTA inspirations",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi",
-            "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwEhGHXVRJco/v1/1200x800.jpg"
+            "title": "Pixel 11a may have just been leaked by an Australian electronics store - 9to5Google",
+            "description": "An Australian electronics store's phone comparison display curiously has a Pixel 11a on it, and it seems to match up with previous leaks.",
+            "url": "http://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
+            "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-10a-berry-2.jpg?quality=82&strip=all&resize=1200,628"
         },
         {
-            "title": "Review | The best video games of 2026 - The Washington Post",
-            "description": "The strength of gaming this year went far beyond \u201cGrand Theft Auto VI.\u201d",
-            "url": "https://www.washingtonpost.com/entertainment/video-games/2026/12/17/best-video-games-2026/",
-            "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/OZR2ACBYA5DBFHOE7R7VHP42BE.jpg&w=1440"
+            "title": "The Path: How David Fajgenbaum saved his own life from a rare disease - CNBC",
+            "description": "David Fajgenbaum joins Becky Quick on The Path to discuss how he found a treatment for his rare disease, and how AI is finding new uses for existing drugs.",
+            "url": "https://www.cnbc.com/2026/12/18/the-path-how-david-fajgenbaum-saved-his-own-life-from-castleman.html",
+            "image": "https://image.cnbcfm.com/api/v1/image/108573261-1797520393806-David__Grad_012b.jpg?v=1797520510&w=1920&h=1080"
         },
         {
-            "title": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app - Ars Technica",
-            "description": "Microsoft\u2019s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-            "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-            "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg"
+            "title": "Google is ending unrestricted anonymous search after decades - Android Police",
+            "description": "Page 4 now needs a Google account, even in Incognito",
+            "url": "https://www.androidpolice.com/google-is-ending-unrestricted-anonymous-search-after-decades/",
+            "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/google-search-sign-in-to-continue.jpg?w=1600&h=900&fit=crop"
         },
         {
-            "title": "Microsoft: Users may need to reinstall Windows to fix update failures - BleepingComputer",
-            "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
-            "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-            "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg"
+            "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice - Nintendo Life",
+            "description": "\"Earlier key art was used as a placeholder\"",
+            "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+            "image": "https://images.nintendolife.com/517c7c77a0e29/1280x720.jpg"
+        },
+        {
+            "title": "Gigantamax Inteleon Special Max Battle Event - Pok\u00e9mon GO Hub",
+            "description": "To compensate for the technical issues that occurred during the original event, Scopely is holding a special Gigantamax Inteleon Max Battle makeup event for affected Trainers on Sunday, January 17, 2027 in the GMT+8 through GMT+14 time zones only.\u00a0 Original t\u2026",
+            "url": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/",
+            "image": "https://pokemongohub.net/wp-content/uploads/2026/11/gigantamax-inteleon.jpg"
         }
     ]
 }
