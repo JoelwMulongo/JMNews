@@ -1,40 +1,40 @@
 {
     "articles": [
         {
-            "title": "Sea of Stars: Sunset Edition is free to claim on Epic Games Store today - Neowin",
+            "title": "Android phones can now share photos with a simple tap - Fox News",
+            "description": "Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.",
+            "url": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap",
+            "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/meta-lawsuit-photo-1.jpg"
+        },
+        {
+            "title": "Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It\u2019s Incredible - Steam Deck HQ",
             "description": "No description available.",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGk2QWVQMjBTa01iYkdreHRRNC1oMzJ1QmtrWm96MUZfVWhjM0xnUHJXWGZzU1VaVGJKVkNyc0x1a25JYmM4MVFGWHVrOTFad0ZlakQxZVVNV0ZoSXFzeTZPcGM1Nlc4aXVScndmeHVEa3RnR3FZM2R6YlgwNWVuNVJLZ2NnRlh3UjFiUV9YUnl4LUVZcTFEYy0xZDZtNWhz?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5",
             "image": null
         },
         {
-            "title": "466-Mile 2021 Mercedes-AMG GT Black Series on Bring a Trailer: Lot 281,291, 720 HP - stupidDOPE",
-            "description": "No description available.",
-            "url": "https://stupiddope.com/2026/12/466-mile-2021-mercedes-amg-gt-black-series-obsidian-black-bring-a-trailer/",
-            "image": null
+            "title": "Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News",
+            "description": "To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds & Waves battle gameplay. The previously unreleased footage shows an\u2026",
+            "url": "https://mynintendonews.com/2026/12/25/leaked-pokemon-winds-waves-battle-gameplay-surface-on-christmas/",
+            "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/06/pokemon_winds_and_waves.jpg?fit=2880%2C1480&ssl=1"
         },
         {
-            "title": "Only One New Movie Captures the Delicious Truth About Tech Gurus Like Elon Musk and Sam Altman. - Slate",
-            "description": "Andrew Garfield\u2019s Sam Altman is nothing like the real one, and that\u2019s what makes him so delicious to watch.",
-            "url": "https://slate.com/culture/2026/12/artificial-openai-movie-intelligence-sam-altman-elon-musk.html",
-            "image": "https://compote.slate.com/images/30451c96-c45e-4b34-9c6f-4fd1a16e7165.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560"
+            "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap - The Hacker News",
+            "description": "Calif used a now-patched iOS certificate flaw to make an iPhone set to Contacts Only open a PDF via AirDrop without a tap.",
+            "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg"
         },
         {
-            "title": "Microsoft confirms Native NVMe driver for Windows 11 - VideoCardz.com",
-            "description": "Native NVMe removes the legacy SCSI translation layer from the Windows storage stack. Microsoft has not confirmed a public release date for Windows 11.",
-            "url": "https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11",
-            "image": "https://cdn.videocardz.com/1/2026/12/WINDOWS-11-NVME-SSD-HERO.webp"
+            "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian - The Hacker News",
+            "description": "A backdoor in Debian's anacron can run a 4 KB payload as root if its SHA-256 hash matches one hidden in an error message.",
+            "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg"
         },
         {
-            "title": "All Unreleased GTA VI Vehicles List Revealed - RockstarINTEL",
-            "description": "A long list of cut vehicles from GTA VI have been discovered by dataminers. Hundreds of cars including fan favourites from GTA V/Online which can't be seen in Leonida have been found within the game files to an extent. We'll be showing you the full list below.",
-            "url": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
-            "image": "https://rockstarintel.com/wp-content/uploads/2026/12/gta-hero-lucia-jason-1280.webp"
-        },
-        {
-            "title": "Forgetting Her Fitbit \u2018Ruined My Whole Weekend\u2019l: When Step Goals Take Over - StudyFinds",
-            "description": "Fitbit users told researchers about guilt, pressure and pacing through chats to hit step goals. Those who questioned the numbers seemed less stressed.",
-            "url": "https://studyfinds.com/fitbit-step-goals-guilt/",
-            "image": "https://studyfinds.com/wp-content/uploads/2024/12/Step-tracker.jpg"
+            "title": "'Tis The Season: Physicists Have Created The World's Smallest Christmas Tree Decorated With Quantum Mechanics - ScienceAlert",
+            "description": "If there's one Christmas tree that won't be getting any presents under it this year, it's this one: the world's smallest Christmas tree, decorated entirely by quantum physics.",
+            "url": "https://www.sciencealert.com/tis-the-season-physicists-have-created-the-worlds-smallest-christmas-tree-decorated-with-quantum-mechanics",
+            "image": "https://www.sciencealert.com/images/2026/12/Christmasscene.png"
         }
     ]
 }
