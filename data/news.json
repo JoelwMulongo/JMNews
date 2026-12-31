@@ -1,40 +1,40 @@
 {
     "articles": [
         {
-            "title": "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: \u2018This Is Not A Game, It Is A Reality We Face Every Day\u2019 - Kotaku",
-            "description": "The American College of Emergency Physicians wants in-game hospitals to be \u2018protected environments where players cannot engage in violence\u2019",
-            "url": "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480",
-            "image": "https://kotaku.com/app/uploads/2026/12/luciaambulance.jpg"
+            "title": "PlayStation Plus Free Games For January 2027 Revealed - GameSpot",
+            "description": "Kick off a new year on PS Plus with these free games.",
+            "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+            "image": "https://www.gamespot.com/wp-content/uploads/2026/12/PS-Plus-January.jpg"
         },
         {
-            "title": "New Home Screen changes in the works for iPhone, per leak - 9to5Mac",
-            "description": "Apple is working on a variety of changes for the iPhone's Home Screen, and leaker pdfu has just uncovered them in iOS 27 code.",
-            "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-glacier-plant-home-screen-ios-27.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-            "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more - 9to5Mac",
-            "description": "A variety of new reports today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade.",
-            "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-            "title": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch - Forbes",
+            "title": "A 300 Days-Later \u2018Marathon\u2019 Review: The Purely PvE Symbiosis Experience - Forbes",
             "description": "No description available.",
-            "url": "https://www.forbes.com/sites/davidphelan/2026/12/29/apple-iphone-18-release-date-new-design-report-sheds-light-on-march-2027-launch/",
+            "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-300-days-later-marathon-review-the-purely-pve-symbiosis-experience/",
             "image": null
         },
         {
-            "title": "Shawn McDowell\u2019s Top 10 Games of 2026 - Giant Bomb",
-            "description": "Shawn McDowell\u2019s Top 10 Games of 2026 - A  list for GiantBomb.com's 2026 Game of the Year extravaganza.",
-            "url": "https://giantbomb.com/articles/shawn-mcdowells-top-10-games-of-2026",
-            "image": "https://media.giantbomb.com/media--file--shawn-s-top-10---shawn-12-28-2026.jpg"
+            "title": "A \u2018GTA 6\u2019 Patch Made Something Players Already Hate Even Worse - Forbes",
+            "description": "No description available.",
+            "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-gta-6-patch-made-something-players-already-hate-even-worse/",
+            "image": null
         },
         {
-            "title": "QSSR's Second Wave Tested: Sony's PS5 AI Upscaler Comes to Three New Games - Digital Foundry",
-            "description": "Narrowing the gap between the base machine and the Pro.",
-            "url": "https://www.digitalfoundry.net/features/qssrs-second-wave-tested-sonys-ps5-ai-upscaler-comes-to-three-new-games",
-            "image": "https://images.digitalfoundry.net/443cbbc10c39d/1280x720.jpg"
+            "title": "iOS 27.4 hints at button change on future iPhone models - 9to5Mac",
+            "description": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models.",
+            "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
+            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls - The Hacker News",
+            "description": "UniFi OS updates fix 10 flaws, including three critical bugs that could expose sensitive data or allow authentication bypass.",
+            "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg"
+        },
+        {
+            "title": "New iPhone 20 Pro leak signals an unexpected size change - 9to5Mac",
+            "description": "Next year's iPhone 20 Pro will reportedly come with larger screens, but per a new leak, they might also be slightly smaller in overall size.",
+            "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
+            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-17-pro-blue-angle-two.jpg?quality=82&strip=all&resize=1200,628"
         }
     ]
 }
