@@ -1,40 +1,34 @@
 {
     "articles": [
         {
-            "title": "PlayStation Plus Free Games For January 2027 Revealed - GameSpot",
-            "description": "Kick off a new year on PS Plus with these free games.",
-            "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
-            "image": "https://www.gamespot.com/wp-content/uploads/2026/12/PS-Plus-January.jpg"
+            "title": "Downtown Seattle high-rise office tower sells for less than half of prepandemic price - The Seattle Times",
+            "description": "Spear Street Capital, a San Francisco real estate firm, bought it from Blackstone, which had paid $612 million to purchase the tower in 2019.",
+            "url": "https://www.seattletimes.com/business/real-estate/u-s-bank%e2%81%a0-center-fetches-256m-less-than-half-of-prepandemic-price/",
+            "image": "https://images.seattletimes.com/wp-content/uploads/2026/12/12312026_tzr_tzr_070206.jpg?d=1200x630"
         },
         {
-            "title": "A 300 Days-Later \u2018Marathon\u2019 Review: The Purely PvE Symbiosis Experience - Forbes",
+            "title": "Warhammer Miniature of the Year 2026 \u2013 The winners revealed - Warhammer Community",
+            "description": "Take a look at your top picks from 2026.",
+            "url": "https://www.warhammer-community.com/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed",
+            "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/moty_results-dec31-2-share-upmbqiw39b.jpg"
+        },
+        {
+            "title": "South Dakota Dealer Sells 1986 Pontiac Firebird Trans Am WS6 Time Capsule for $25,000 - autoevolution",
             "description": "No description available.",
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-300-days-later-marathon-review-the-purely-pve-symbiosis-experience/",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHRUUHZ2elBXaEYxQVRjV2t0ZEpiNDA3WUFnWHVfci00b251LUtKRE1ZRlZJNHA5NXRTcGFiR0dfUy1PYWN3bzRwM25zVmtiRjNuTG9PM2ZwMXY5Vm5xVVFfUmVKNkRxakRrdnNXUTNtM21Md2JiOTdrWmJMSkRNMnlTOTlKZUlUSzF1WUV6QWI1U0xZZTQ4cFZVOU9MR21XQXNGaTJHUFZkOHZqa0RsOWQ2ekIyemxOOE9Hb01OVEpmUTBfa3k5TWVR?oc=5",
             "image": null
         },
         {
-            "title": "A \u2018GTA 6\u2019 Patch Made Something Players Already Hate Even Worse - Forbes",
-            "description": "No description available.",
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-gta-6-patch-made-something-players-already-hate-even-worse/",
-            "image": null
+            "title": "10 worst passwords of 2026 revealed. Is yours on the list? - Fox News",
+            "description": "NordPass's eighth annual report found \"123456\" topping the world's most common passwords again, with \"admin\" and \"password\" in millions of leaked records.",
+            "url": "https://www.foxnews.com/tech/10-worst-passwords-2026-revealed-yours-list",
+            "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Password-Photo-2.jpg"
         },
         {
-            "title": "iOS 27.4 hints at button change on future iPhone models - 9to5Mac",
-            "description": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models.",
-            "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628"
-        },
-        {
-            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls - The Hacker News",
-            "description": "UniFi OS updates fix 10 flaws, including three critical bugs that could expose sensitive data or allow authentication bypass.",
-            "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg"
-        },
-        {
-            "title": "New iPhone 20 Pro leak signals an unexpected size change - 9to5Mac",
-            "description": "Next year's iPhone 20 Pro will reportedly come with larger screens, but per a new leak, they might also be slightly smaller in overall size.",
-            "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
-            "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-17-pro-blue-angle-two.jpg?quality=82&strip=all&resize=1200,628"
+            "title": "New T\u2019au Empire Supreme Commander spearheads the Great Expansion - Warhammer Community",
+            "description": "New battlesuits, updated classics, and more revealed for Warhammer 40,000.",
+            "url": "https://www.warhammer-community.com/articles/jcdkabik/new-tau-empire-supreme-commander-spearheads-the-great-expansion",
+            "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/2-share02-mdf7gygjzq.jpg"
         }
     ]
 }
